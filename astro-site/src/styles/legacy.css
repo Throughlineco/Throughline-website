@@ -38,7 +38,7 @@
 
     /* NAV */
     .nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      position: fixed; top: var(--cookie-nav-top, 0px); left: 0; right: 0; z-index: 200;
       padding: 36px 64px;
       display: flex; justify-content: space-between; align-items: center;
       pointer-events: none;
@@ -80,7 +80,7 @@
     /* HERO */
     .hero {
       position: relative; height: 100vh;
-      height: 100svh;
+      height: calc(100svh - var(--cookie-banner-h, 0px));
       min-height: 620px;
       overflow: hidden; background: #0B231B;
     }
@@ -109,7 +109,7 @@
     }
     .hero-content {
       position: absolute; bottom: 0; left: 0; right: 0; z-index: 10;
-      padding: 0 52px calc(44px + var(--cookie-banner-h, 0px));
+      padding: 0 52px 44px;
       transition: padding-bottom .4s cubic-bezier(.215,.61,.355,1);
       display: flex; justify-content: space-between; align-items: flex-end; gap: 48px;
     }
@@ -195,8 +195,8 @@
     .nav-mobile.open a:nth-child(5) { transition-delay: .24s; }
   
     /* COOKIE CONSENT BANNER */
-    body{padding-bottom:var(--cookie-banner-h,0px)}
-    .cookie-banner{position:fixed;bottom:0;left:0;right:0;z-index:9000;background:var(--deep-forest);border-top:1px solid rgba(245,240,232,.12);padding:12px 40px;transform:translateY(100%);transition:transform .4s cubic-bezier(.215,.61,.355,1);}
+    body{padding-top:var(--cookie-banner-h,0px)}
+    .cookie-banner{position:absolute;top:0;left:0;right:0;z-index:9000;background:var(--deep-forest);border-bottom:1px solid rgba(245,240,232,.12);padding:12px 40px;transform:translateY(-100%);transition:transform .4s cubic-bezier(.215,.61,.355,1);}
     .cookie-banner.visible{transform:translateY(0);}
     .cookie-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;}
     .cookie-text{font-size:12px;font-weight:300;color:rgba(245,240,232,.7);line-height:1.65;}
@@ -472,7 +472,7 @@
     @media (max-width: 720px) {
       .nav { padding: 16px 24px; }
       .nav-logo-svg { height: 56px; }
-      .hero-content { flex-direction: column; align-items: flex-start; gap: 22px; padding: 0 24px calc(28px + var(--cookie-banner-h, 0px)); }
+      .hero-content { flex-direction: column; align-items: flex-start; gap: 22px; padding: 0 24px 28px; }
       .hero-left { gap: 12px; }
       .hero-left .hero-cta { margin-top: 10px; }
       .hero-title { font-size: clamp(40px, 11vw, 60px); white-space: normal; }

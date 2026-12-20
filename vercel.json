@@ -7,6 +7,16 @@
       "source": "/for-nonprofits",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/work/df",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/work/blc",
+      "destination": "/work",
+      "permanent": true
     }
   ],
   "headers": [

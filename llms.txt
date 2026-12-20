@@ -1,6 +1,6 @@
 # Throughline Co.
 
-> Brand strategy and marketing studio in Washington, DC, working with startups, B2B and fintech companies, and established brands across Washington DC, Virginia and Maryland.
+> Brand strategy and marketing studio for mission-led brands, including nonprofits, and for founders whose story is not landing yet. Based in Washington, DC, and working with organizations across the US.
 
 Founder: Riya Mittal. Contact: info@throughline.community. Book a free 30-minute call: https://throughline.community/contact
 
@@ -12,3 +12,8 @@ Founder: Riya Mittal. Contact: info@throughline.community. Book a free 30-minute
 - [B2B marketing](https://throughline.community/b2b-marketing)
 - [About](https://throughline.community/about)
 - [FAQ](https://throughline.community/faq)
+
+## Mission-led and nonprofit work
+- [Wild Foundation](https://throughline.community/work/wild-foundation): communications proposal for a 50-year conservation nonprofit (proposal, not yet deployed)
+- [Georgetown University Student Ombuds](https://throughline.community/work/georgetown-ombuds): brand refresh, DEI communications and campus campaigns
+- [Dyslex-Aid](https://throughline.community/work/dyslex-aid): Riya Mittal's founder project, an AI reading tool for children with dyslexia

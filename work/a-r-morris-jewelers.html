@@ -152,6 +152,8 @@
 
     .nav-mobile { position: fixed; inset: 0; z-index: 195; background: var(--deep-forest); display: flex; flex-direction: column; justify-content: center; padding: 80px 40px 60px; opacity: 0; pointer-events: none; transition: opacity .32s cubic-bezier(.215,.61,.355,1); }
     .nav-mobile.open { opacity: 1; pointer-events: all; }
+    .nav-mobile { visibility: hidden; transition: opacity .32s cubic-bezier(.215,.61,.355,1), visibility 0s linear .32s; }
+    .nav-mobile.open { visibility: visible; transition-delay: 0s; }
     .nav-mobile a { font-family: var(--font-body); font-size: 28px; font-weight: 900; letter-spacing: -.025em; color: rgba(245,240,232,.65); padding: 20px 0; display: block; border-bottom: 1px solid rgba(245,240,232,.08); opacity: 0; transform: translateY(14px); transition: opacity .38s cubic-bezier(.215,.61,.355,1), transform .38s cubic-bezier(.215,.61,.355,1), color .2s; }
     .nav-mobile a:last-child { border-bottom: none; }
     .nav-mobile a.active { color: #D2967C; }
@@ -172,7 +174,7 @@
     .cookie-text a{color:#8FAB8C;text-decoration:underline;}
     .cookie-actions{display:flex;gap:10px;flex-shrink:0;}
     .cookie-btn{font-family:var(--font-body);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:10px 22px;border-radius:9999px;border:none;transition:opacity .2s;}
-    .cookie-btn-decline{background:transparent;color:rgba(245,240,232,.55);border:1px solid rgba(245,240,232,.2);}
+    .cookie-btn-decline{background:transparent;color:rgba(245,240,232,.7);border:1px solid rgba(245,240,232,.2);}
     .cookie-btn-decline:hover{color:rgba(245,240,232,.9);border-color:rgba(245,240,232,.5);}
     .cookie-btn-accept{background:#A55939;color:var(--cream);}
     .cookie-btn-accept:hover{opacity:.85;}
@@ -193,7 +195,6 @@
     gtag('js', new Date());
     gtag('config', 'G-XB1J0CMTXV');
   </script>
-  <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body class="study">
 
@@ -331,7 +332,6 @@
     console.log('%cLooking for the throughline?', 'font-size:16px;font-weight:bold;color:#C2714F;');
     console.log('%cWe find them for brands like yours. throughline.community/contact', 'font-size:12px;color:#2C3E35;');
   </script>
-  <script src="/assets/site.js" defer></script>
   <script src="/assets/site.js" defer></script>
 </body>
 </html>

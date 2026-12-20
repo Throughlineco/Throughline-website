@@ -4,18 +4,19 @@
   <meta charset="UTF-8">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FAQ | Throughline Co.</title>
+  <title>FAQ: Brand Strategy for Mission-Led Brands | Throughline Co.</title>
   <link rel="canonical" href="https://throughline.community/faq">
-  <meta property="og:title" content="FAQ | Throughline Co.">
-  <meta name="description" content="What purpose-driven means, who we work with, pricing, timelines, and everything else people ask before booking a call.">
-  <meta property="og:description" content="What purpose-driven means, who we work with, pricing, timelines, and everything else people ask before booking a call.">
+  <meta property="og:title" content="FAQ: Brand Strategy for Mission-Led Brands | Throughline Co.">
+  <meta name="description" content="What purpose-driven means, whether we work with nonprofits, pricing, timelines, and everything else people ask before booking a call with Throughline Co.">
+  <meta property="og:description" content="What purpose-driven means, whether we work with nonprofits, pricing, timelines, and everything else people ask before booking a call with Throughline Co.">
+  <meta property="og:type" content="website">
   <meta property="og:url" content="https://throughline.community/faq">
   <meta property="og:image" content="https://throughline.community/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="FAQ | Throughline Co.">
-  <meta name="twitter:description" content="What purpose-driven means, who we work with, pricing, timelines, and everything else people ask before booking a call.">
+  <meta name="twitter:title" content="FAQ: Brand Strategy for Mission-Led Brands | Throughline Co.">
+  <meta name="twitter:description" content="What purpose-driven means, whether we work with nonprofits, pricing, timelines, and everything else people ask before booking a call with Throughline Co.">
   <meta name="twitter:image" content="https://throughline.community/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,7 +32,7 @@
         "name": "Throughline Co.",
         "url": "https://throughline.community/",
         "logo": "https://throughline.community/favicon.svg",
-        "description": "Washington DC brand strategy and marketing agency helping startups, B2B companies, and established brands build the positioning, messaging, and voice their story is missing.",
+        "description": "Brand strategy and marketing studio for mission-led brands, including nonprofits, and for founders whose story is not landing yet. Based in Washington, DC, and working with organizations across the US.",
         "sameAs": ["https://www.linkedin.com/company/throughline-co/"],
         "foundingDate": "2026-04",
         "founder": { "@id": "https://throughline.community/about#riya-mittal" }
@@ -101,7 +102,7 @@
     /* FAQ CONTENT */
     .faq-wrap { max-width: 760px; margin: 0 auto; padding: 88px 40px 120px; }
     .faq-category { margin-bottom: 56px; }
-    .faq-category-label { font-size: 10px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #9D5537; margin-bottom: 24px; display: block; }
+    .faq-category-label { margin-top: 0; font-size: 10px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #9D5537; margin-bottom: 24px; display: block; }
     .faq-item { border-bottom: 1px solid rgba(44,62,53,.12); }
     .faq-item:first-child { border-top: 1px solid rgba(44,62,53,.12); }
     .faq-item summary {
@@ -159,6 +160,8 @@
     @media (max-width: 1100px) { .nav-hamburger { display: flex; } }
     .nav-mobile { position: fixed; inset: 0; z-index: 195; background: var(--deep-forest); display: flex; flex-direction: column; justify-content: center; padding: 80px 40px 60px; opacity: 0; pointer-events: none; transition: opacity .32s cubic-bezier(.215,.61,.355,1); }
     .nav-mobile.open { opacity: 1; pointer-events: all; }
+    .nav-mobile { visibility: hidden; transition: opacity .32s cubic-bezier(.215,.61,.355,1), visibility 0s linear .32s; }
+    .nav-mobile.open { visibility: visible; transition-delay: 0s; }
     .nav-mobile a { font-family: var(--font-body); font-size: 28px; font-weight: 900; letter-spacing: -.025em; color: rgba(245,240,232,.65); padding: 20px 0; display: block; border-bottom: 1px solid rgba(245,240,232,.08); opacity: 0; transform: translateY(14px); transition: opacity .38s cubic-bezier(.215,.61,.355,1), transform .38s cubic-bezier(.215,.61,.355,1), color .2s; }
     .nav-mobile a:last-child { border-bottom: none; }
     .nav-mobile a:hover { color: var(--cream); }
@@ -179,7 +182,7 @@
     .cookie-text a{color:#8FAB8C;text-decoration:underline;}
     .cookie-actions{display:flex;gap:10px;flex-shrink:0;}
     .cookie-btn{font-family:var(--font-body);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:10px 22px;border-radius:9999px;border:none;transition:opacity .2s;}
-    .cookie-btn-decline{background:transparent;color:rgba(245,240,232,.55);border:1px solid rgba(245,240,232,.2);}
+    .cookie-btn-decline{background:transparent;color:rgba(245,240,232,.7);border:1px solid rgba(245,240,232,.2);}
     .cookie-btn-decline:hover{color:rgba(245,240,232,.9);border-color:rgba(245,240,232,.5);}
     .cookie-btn-accept{background:#A55939;color:var(--cream);}
     .cookie-btn-accept:hover{opacity:.85;}
@@ -258,7 +261,7 @@
       "name": "Do you work with organizations outside the US?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We're based between Washington, D.C. and Bangalore and work with organizations across the US and internationally. Everything is run remotely by default."
+        "text": "Yes. We're based in Washington, DC and work with organizations across the US and internationally. Everything is run remotely by default."
       }
     },
     {
@@ -352,7 +355,7 @@
   <main class="faq-wrap">
 
     <div class="faq-category">
-      <span class="faq-category-label">Our approach</span>
+      <h2 class="faq-category-label">Our approach</h2>
 
       <details class="faq-item" id="purpose-driven">
         <summary>What does "purpose-driven" mean?</summary>
@@ -377,7 +380,7 @@
     </div>
 
     <div class="faq-category">
-      <span class="faq-category-label">Working together</span>
+      <h2 class="faq-category-label">Working together</h2>
 
       <details class="faq-item">
         <summary>What if I don't have my brand fully figured out yet?</summary>
@@ -403,7 +406,7 @@
       <details class="faq-item">
         <summary>Do you work with organizations outside the US?</summary>
         <div class="faq-answer">
-          <p>Yes. We're based between Washington, D.C. and Bangalore and work with organizations across the US and internationally. Everything is run remotely by default.</p>
+          <p>Yes. We're based in Washington, DC and work with organizations across the US and internationally. Everything is run remotely by default.</p>
         </div>
       </details>
 
@@ -423,7 +426,7 @@
     </div>
 
     <div class="faq-category">
-      <span class="faq-category-label">Pricing &amp; logistics</span>
+      <h2 class="faq-category-label">Pricing &amp; logistics</h2>
 
       <details class="faq-item">
         <summary>How much does this cost?</summary>

@@ -58,8 +58,9 @@ STUDIES = [
     {
         "slug": "payro-finance",
         "client": "Payro Finance",
-        "title": "Payro Finance case study: LinkedIn strategy for a fintech",
-        "description": "How Throughline Co. rebuilt a fintech's LinkedIn content around one buyer: followers up 118% and monthly click-to-apply from 12 to 161 in four months.",
+        "title": "Payro Finance: B2B LinkedIn case study",
+        "page_title": "Payro Finance: B2B LinkedIn Case Study | Throughline Co.",
+        "description": "Throughline Co. case study: rebuilding a fintech's LinkedIn content around one buyer. Followers up 118%, monthly click-to-apply from 12 to 161 in four months.",
         "dek": "We did not go viral. We got specific.",
         "meta": [("Who", "Payroll funding for small businesses"), ("Where", "McLean, Virginia"),
                  ("When", "December 2025 to April 2026"), ("What we did", "LinkedIn strategy, content, brand infrastructure")],
@@ -423,7 +424,7 @@ PUBLIC = [s for s in STUDIES if s["slug"] not in HIDDEN]
 def render(i, s):
     nxt = PUBLIC[(i + 1) % len(PUBLIC)]
     url = f"{SITE}/work/{s['slug']}"
-    page_title = f"{s.get('short', s['client'])} Case Study | Throughline Co."
+    page_title = s.get("page_title") or f"{s.get('short', s['client'])} Case Study | Throughline Co."
     image = f"{SITE}/{s['hero'][0]}" if s.get("hero") else f"{SITE}/og-image.png"
     about = {"@type": "Organization", "name": s["client"]}
     if s.get("link"):
@@ -554,5 +555,9 @@ if __name__ == "__main__":
     os.makedirs("work", exist_ok=True)
     for i, s in enumerate(PUBLIC):
         path = f"work/{s['slug']}.html"
-        open(path, "w", encoding="utf-8").write(render(i, s))
+        html = render(i, s)
+        for tag in ('  <link rel="stylesheet" href="/assets/site.css">\n', '  <script src="/assets/site.js" defer></script>\n'):
+            first = html.find(tag)
+            html = html[:first + len(tag)] + html[first + len(tag):].replace(tag, "")
+        open(path, "w", encoding="utf-8").write(html)
         print("wrote", path)

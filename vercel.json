@@ -54,5 +54,6 @@
     "api/*.py": {
       "excludeFiles": "astro-site/**"
     }
-  }
+  },
+  "trailingSlash": false
 }

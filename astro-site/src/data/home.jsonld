@@ -5,6 +5,7 @@
         "@type": "Organization",
         "@id": "https://throughline.community/#organization",
         "name": "Throughline Co.",
+        "alternateName": ["Throughline", "ThroughlineCo"],
         "url": "https://throughline.community/",
         "logo": "https://throughline.community/favicon.svg",
         "description": "Brand strategy and marketing studio for mission-led brands, including nonprofits, and for founders whose story is not landing yet. Based in Washington, DC, and working with organizations across the US.",

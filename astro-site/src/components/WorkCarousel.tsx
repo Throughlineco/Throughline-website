@@ -44,6 +44,8 @@ export default function WorkCarousel({ projects, totalCaseStudies }: { projects:
                 key={p.slug}
                 className="wk-media"
                 src={`/assets/work/${p.slug}/feature.webp`}
+                srcSet={`/assets/work/${p.slug}/feature-640.webp 640w, /assets/work/${p.slug}/feature.webp 1280w`}
+                sizes="(max-width: 720px) 92vw, 640px"
                 width={1280}
                 height={800}
                 alt={p.alt}
@@ -79,7 +81,7 @@ export default function WorkCarousel({ projects, totalCaseStudies }: { projects:
                   ref={(el) => { thumbs.current[i] = el; }}
                   onClick={() => go(i)}
                 >
-                  <img src={`/assets/work/${p.slug}/thumb.webp`} width={800} height={450} alt="" loading="lazy" decoding="async" />
+                  <img src={`/assets/work/${p.slug}/thumb.webp`} srcSet={`/assets/work/${p.slug}/thumb-400.webp 400w, /assets/work/${p.slug}/thumb.webp 800w`} sizes="(max-width: 720px) 45vw, 220px" width={800} height={450} alt="" loading="lazy" decoding="async" />
                   <span>{p.name}</span>
                 </button>
               </li>

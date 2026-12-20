@@ -414,8 +414,14 @@ STUDIES = [
 ]
 
 
+# DF and BLC stay off the public site until the client gives written permission.
+# Their copy stays in STUDIES because build_review.py reads it.
+HIDDEN = {"df", "blc"}
+PUBLIC = [s for s in STUDIES if s["slug"] not in HIDDEN]
+
+
 def render(i, s):
-    nxt = STUDIES[(i + 1) % len(STUDIES)]
+    nxt = PUBLIC[(i + 1) % len(PUBLIC)]
     url = f"{SITE}/work/{s['slug']}"
     page_title = f"{s.get('short', s['client'])} Case Study | Throughline Co."
     image = f"{SITE}/{s['hero'][0]}" if s.get("hero") else f"{SITE}/og-image.png"
@@ -530,7 +536,7 @@ def render(i, s):
 
     <nav class="study-next" aria-label="More work">
       <a class="study-next-link" href="/work/{nxt['slug']}"><small>Next case study</small><span>{e(nxt['client'])} <span aria-hidden="true">→</span></span></a>
-      <a href="/contact" class="btn-terra">Book a discovery call</a>
+      <a href="/contact" class="btn-terra">Book a free 30-min call</a>
     </nav>
   </main>
 
@@ -546,7 +552,7 @@ def render(i, s):
 
 if __name__ == "__main__":
     os.makedirs("work", exist_ok=True)
-    for i, s in enumerate(STUDIES):
+    for i, s in enumerate(PUBLIC):
         path = f"work/{s['slug']}.html"
         open(path, "w", encoding="utf-8").write(render(i, s))
         print("wrote", path)

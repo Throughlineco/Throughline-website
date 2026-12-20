@@ -113,14 +113,14 @@
     .form-heading { font-family: var(--font-display); font-size: clamp(24px, 3vw, 40px); font-weight: 400; font-style: italic; color: var(--deep-forest); margin-bottom: 12px; }
     .form-subhead { font-size: 14px; font-weight: 300; line-height: 1.65; color: rgba(44,62,53,.68); margin-bottom: 48px; }
     .form-field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 32px; }
-    .form-label { font-size: 10px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: rgba(44,62,53,.55); transition: color .25s; }
+    .form-label { font-size: 10px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: #2c3e35d1; transition: color .25s; }
     .form-field:focus-within .form-label { color: var(--deep-forest); }
     .form-input { background: transparent; border: none; border-bottom: 1px solid rgba(44,62,53,.18); padding: 12px 0; font-family: var(--font-body); font-size: 15px; font-weight: 300; color: var(--deep-forest); outline: none; transition: border-color .3s; }
     .form-input:focus { border-color: var(--sage-green); }
     .form-textarea { background: transparent; border: none; border-bottom: 1px solid rgba(44,62,53,.18); border-left: 2px solid rgba(194,113,79,.22); padding: 12px 0 12px 14px; font-family: var(--font-body); font-size: 15px; font-weight: 300; color: var(--deep-forest); outline: none; resize: vertical; min-height: 120px; line-height: 1.75; transition: border-color .3s; }
     .form-textarea:focus { border-color: var(--sage-green); }
     .form-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
-    .form-pill { font-size: 11px; font-weight: 700; letter-spacing: .06em; padding: 7px 16px; border-radius: 9999px; border: 1.5px solid rgba(44,62,53,.2); color: rgba(44,62,53,.55); background: transparent; cursor: pointer; transition: border-color .2s, color .2s, background .2s; }
+    .form-pill { font-size: 11px; font-weight: 700; letter-spacing: .06em; padding: 7px 16px; border-radius: 9999px; border: 1.5px solid rgba(44,62,53,.2); color: #2c3e35d1; background: transparent; cursor: pointer; transition: border-color .2s, color .2s, background .2s; }
     .form-pill.selected { border-color: var(--sage-green); color: var(--deep-forest); background: rgba(61,107,79,.08); }
     .form-pill:focus-visible { outline: 2px solid var(--sage-green); outline-offset: 2px; }
     .form-submit { display: inline-flex; align-items: center; gap: 10px; background: var(--deep-forest); color: var(--cream); font-family: var(--font-body); font-size: 14px; font-weight: 700; letter-spacing: .04em; padding: 16px 40px; border-radius: 9999px; border: none; cursor: pointer; transition: opacity .25s, transform .2s; margin-top: 8px; }
@@ -172,6 +172,7 @@
     .nav-mobile.open a:nth-child(5) { transition-delay: .24s; }
   
     /* COOKIE CONSENT BANNER */
+    body{padding-bottom:var(--cookie-banner-h,0px)}
     .cookie-banner{position:fixed;bottom:0;left:0;right:0;z-index:9000;background:var(--deep-forest);border-top:1px solid rgba(245,240,232,.12);padding:20px 40px;transform:translateY(100%);transition:transform .4s cubic-bezier(.215,.61,.355,1);}
     .cookie-banner.visible{transform:translateY(0);}
     .cookie-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;}
@@ -301,7 +302,7 @@
           <label class="form-label" for="source">How did you find us?</label>
           <input type="text" class="form-input" id="source" name="source" placeholder="LinkedIn, referral, search, word of mouth, other" maxlength="200">
         </div>
-        <button type="submit" class="form-submit">Send the thread →</button>
+        <button type="submit" class="form-submit">Send your message →</button>
         <p class="form-error" id="formError" role="alert"></p>
       </form>
 
@@ -359,7 +360,7 @@
         errEl.textContent = 'Something went wrong sending this. Your answers are still here. Please try again, or email info@throughline.community directly.';
         errEl.classList.add('visible');
         submitBtn.disabled = false;
-        submitBtn.textContent = 'Send the thread →';
+        submitBtn.textContent = 'Send your message →';
       }
     });
 

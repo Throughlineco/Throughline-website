@@ -22,7 +22,7 @@ export default function SitePanels({ sites }: { sites: Site[] }) {
     <section className="home-sec sites-sec" id="websites">
       <div className="home-head reveal">
         <h2 className="sites-h">Websites we have built</h2>
-        <p className="sites-sub">Live now. Click a panel to see the next site, then click its name to visit it.</p>
+        <p className="sites-sub">Live now. Hover or tap a panel to open it, then use its link to visit the site.</p>
       </div>
       <ul className="sp-row reveal">
         {sites.map((s, i) => (
@@ -33,6 +33,7 @@ export default function SitePanels({ sites }: { sites: Site[] }) {
             onMouseEnter={() => { if (canHover) go(i); }}
           >
             <img src={`/assets/work/${s.slug}/${s.img}.webp`} alt="" loading="lazy" decoding="async" />
+            <span className="sp-tag" aria-hidden="true">{s.name}</span>
             <a
               className="sp-label"
               href={s.href}
